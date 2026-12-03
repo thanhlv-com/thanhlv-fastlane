@@ -217,7 +217,7 @@
     ],
     "bundle_id": "com.thanhlv.gomoniamphat",
     "package_name": "com.thanhlv.gomoniamphat",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "obfuscate": true,
     "description": "Ứng dụng gõ mõ niệm phật chuẩn âm chùa, tích lũy công đức với chế độ auto click tốc độ 0.25s, 0.5s, 1s, 2s."
   },
