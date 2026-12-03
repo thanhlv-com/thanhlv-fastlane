@@ -1286,7 +1286,7 @@ def prepare_and_normalize_app_store_screenshots!(metadata_dir, screenshots_dir)
     meta_locales = Dir.glob(File.join(metadata_dir, "*"))
                       .select { |d| File.directory?(d) }
                       .map { |d| File.basename(d) }
-                      .reject { |n| ["screenshots", "images", "review_information", "default", "appleTV", "iMessage"].include?(n) }
+                      .reject { |n| ["screenshots", "images", "review_information", "default", "appleTV", "iMessage", "header", "headers"].include?(n) }
   end
   meta_locales = ["en-US"] if meta_locales.empty?
 
