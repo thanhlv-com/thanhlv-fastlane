@@ -172,7 +172,7 @@
     ],
     "bundle_id": "com.thanhlv.demtienusd",
     "package_name": "com.thanhlv.demtienusd",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "obfuscate": true,
     "description": "Count US Dollar bills & coins, balance cash drawers, manage till float, and export PDF cash reports."
   },
